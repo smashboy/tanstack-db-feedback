@@ -1,3 +1,11 @@
+## Update: Response From Kyle Mathews
+
+Kyle Mathews wrote a detailed response to this feedback here:
+
+https://gist.github.com/KyleAMathews/932948d2052ef2113adae60c749e994b
+
+First of all, thanks a lot to Kyle for such a detailed response and for clarifying the intended TanStack DB mental model. It helped me understand several parts of the API better.
+
 # tanstack-db-feedback
 
 I keep trying to deep dive into TanStack DB, but my DX from the very start has been awful.
